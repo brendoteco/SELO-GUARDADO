@@ -1,5 +1,8 @@
 # Selo Guardado
 
-Cópia guardada do PDV (pdv.html) e do Selo10 (selo10.html) da Perfect Pizzaria, salva em 13/12/2026.
+Cópia guardada da Perfect Pizzaria, salva em 13/12/2026 a pedido do Bruno:
+
+- selo10.html: versão ANTERIOR à primeira tela nova (antes da reorganização para vender).
+- pdv.html: PDV atual da época (com motoboy e microfone).
 
 Este repositório é só reserva: não atualizar nem mexer sem o Bruno pedir.
